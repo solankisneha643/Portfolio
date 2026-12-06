@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neha Solanki – B.Sc. Nursing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05080f;--surface:#101a24;--ink:#eaf3f7;--muted:#a3b7c2;--line:#1f3140;--accent:#ff5273;--cyan:#38e1ff;--tint:#2a1620;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070d14;--surface:#101a24;--ink:#eaf3f7;--muted:#94a8b3;--line:#1f3140;--accent:#ff5273;--cyan:#38e1ff;--tint:#2a1620}}
+:root[data-theme="dark"]{--bg:#070d14;--surface:#101a24;--ink:#eaf3f7;--muted:#94a8b3;--line:#1f3140;--accent:#ff5273;--cyan:#38e1ff;--tint:#2a1620}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 600px at 85% 8%,rgba(255,82,115,.20),transparent 60%),radial-gradient(800px 600px at 5% 45%,rgba(56,225,255,.13),transparent 60%),radial-gradient(900px 700px at 80% 92%,rgba(140,90,255,.18),transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.stage{position:relative;min-height:92vh;min-height:92svh;color:#fff}
+#gl{position:fixed;inset:0;z-index:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+#gl:active{cursor:grabbing}
+.nogl #gl{display:none}
+nav{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;gap:6px 22px;flex-wrap:wrap;padding:20px 24px;font-weight:500;font-size:15px}
+nav a{color:#c4d6de;text-decoration:none}
+nav a:hover{color:#fff}
+.hero-text{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 24px 22px;max-width:980px;pointer-events:none}
+.hero-text .btns{pointer-events:auto}
+h1{font-weight:800;font-size:clamp(46px,10vw,104px);line-height:.98;margin:0 0 12px;letter-spacing:-.02em;text-shadow:0 0 40px rgba(255,82,115,.45)}
+.role{font-size:clamp(16px,2.4vw,21px);color:#c9d9e0;max-width:34em;margin:0 0 18px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid #ff5273}
+.btn.primary{background:#ff5273;color:#2a0510}
+.btn.ghost{color:#ff8da1}
+.live{display:flex;align-items:center;gap:14px;font-size:14px;color:#9fd3de}
+.live b{font-size:22px;color:#38e1ff;min-width:2.4em}
+#ecg{width:100%;height:56px;display:block;margin-top:6px}
+.hint{position:absolute;z-index:2;top:64px;right:24px;font-size:14px;color:#9fb4be;text-align:right}
+.wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px}
+section{padding:54px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h2{display:inline-block;background:linear-gradient(90deg,#ffffff,#ff8da1 60%,#38e1ff);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(28px,5vw,40px);margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.tilt{background:rgba(16,26,36,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(120,200,220,.22);border-radius:14px;padding:22px;transition:transform .18s ease-out,border-color .2s;transform-style:preserve-3d;will-change:transform}
+.tilt:hover{border-color:var(--accent);box-shadow:0 0 28px rgba(255,82,115,.3)}
+.tilt h3{margin:0 0 4px;font-size:19px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 8px}
+.tilt ul{margin:8px 0 0;padding-left:20px}
+.tilt li{margin-bottom:4px}
+.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:56px;line-height:1;color:var(--accent);margin:10px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500;transition:transform .15s,border-color .15s}
+.chips li:hover{transform:translateY(-4px) scale(1.05);border-color:var(--accent)}
+.row{display:block;text-decoration:none;color:var(--ink)}
+.row span{display:block;color:var(--muted);font-size:14px}
+.row strong{font-size:19px}
+footer{padding:30px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tilt,.chips li{transition:none}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+<canvas id="gl" aria-label="Interactive 3D heart. Drag to rotate, click to send a pulse."></canvas>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#education">Education</a><a href="#training">Clinical training</a><a href="#skills">Skills</a><a href="#learning">Seminars</a><a href="#contact">Contact</a></nav>
+<div class="hint">Drag to rotate.<br>Click the heart to send a pulse.</div>
+<div class="hero-text">
+<h1>Neha Solanki</h1>
+<p class="role">B.Sc. Nursing student at Vardhman Mahavir Medical College &amp; Safdarjung Hospital, New Delhi. Looking for a Graduate Nurse Trainee or Staff Nurse role in Delhi/NCR.</p>
+<div class="btns"><a class="btn primary" href="#contact">Contact me</a><a class="btn ghost" href="#training">See my training</a><a class="btn ghost" href="https://www.linkedin.com/in/neha-solanki-17882a454/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="live"><span>Live heart rate</span><b id="bpm">72</b><span>BPM</span></div>
+<canvas id="ecg" aria-hidden="true"></canvas>
+</div>
+</div>
+
+<div class="wrap">
+<section id="about">
+<h2>About me</h2>
+<p>I am a nursing student with hands-on clinical training at a government tertiary-care hospital. I care about patient safety, infection control and clear communication, and I want to keep learning through structured clinical training at a reputed hospital.</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<p class="sub">Nursing course years 2023 to 2027.</p>
+<div class="grid">
+<div class="tilt"><h3>B.Sc. Nursing</h3><p class="meta">Vardhman Mahavir Medical College &amp; Safdarjung Hospital, New Delhi</p><p class="big">2023–27</p></div>
+<div class="tilt"><h3>Class XII (CBSE)</h3><p class="meta">Brahmanand Public School, Bulandshahr, 2021</p><p class="big"><span data-count="95.2">95.2</span>%</p></div>
+<div class="tilt"><h3>Class X (CBSE)</h3><p class="meta">Brahmanand Public School, Bulandshahr, 2019</p><p class="big"><span data-count="92.6">92.6</span>%</p></div>
+</div>
+</section>
+
+<section id="training">
+<h2>Clinical training</h2>
+<p class="sub">Hospital internship and community postings.</p>
+<div class="grid">
+<div class="tilt"><h3>Intern Nurse</h3><p class="meta">Safdarjung Hospital, New Delhi (government hospital)</p>
+<ul><li>Vital signs monitoring and reporting of abnormal findings</li><li>Support with medication administration under supervision</li><li>Patient care, dressing, positioning and mobility support</li><li>Infection control, hand hygiene and biomedical waste segregation</li><li>Patient charts and shift handover notes</li></ul></div>
+<div class="tilt"><h3>Community health posting</h3><p class="meta">Places I trained at</p>
+<ul><li>RHTC Najafgarh</li><li>Sarojini Nagar</li><li>SDMC</li><li>Lajpat Nagar colony hospital</li></ul></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Clinical skills</h2>
+<p class="sub">Practised during my nursing training.</p>
+<ul class="chips"><li>Vital signs monitoring</li><li>Medication administration</li><li>IV cannulation and fluids</li><li>Wound care and dressing</li><li>Catheter and Ryle’s tube care</li><li>Oxygen therapy and nebulisation</li><li>Blood glucose monitoring</li><li>BLS and CPR</li><li>Infection prevention</li><li>Patient safety</li><li>Nursing documentation</li></ul>
+</section>
+
+<section id="learning">
+<h2>Certification and seminars</h2>
+<div class="grid">
+<div class="tilt"><h3>Basic Life Support (BLS)</h3><p class="meta">Certificate obtained in 2024</p></div>
+<div class="tilt"><h3>Seminars and training</h3><ul><li>Burns seminar and training</li><li>Nursicon seminar</li><li>NOTTO seminar</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="sub">Open to graduate nurse trainee and staff nurse openings in Delhi/NCR.</p>
+<div class="grid">
+<a class="tilt row" href="mailto:solankisneha643@gmail.com"><span>Email</span><strong>solankisneha643@gmail.com</strong></a>
+<a class="tilt row" href="https://www.linkedin.com/in/neha-solanki-17882a454/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Neha Solanki</strong></a>
+</div>
+</section>
+<footer>© Neha Solanki</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var stage=document.getElementById('stage'),cv=document.getElementById('gl'),ecg=document.getElementById('ecg'),bpmEl=document.getElementById('bpm');
+var ectx=ecg.getContext('2d');
+
+/* tilt cards */
+document.querySelectorAll('.tilt').forEach(function(el){
+ el.addEventListener('pointermove',function(e){if(rm||e.pointerType==='touch')return;var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(700px) rotateY('+(x*12)+'deg) rotateX('+(-y*12)+'deg) translateZ(8px)';});
+ el.addEventListener('pointerleave',function(){el.style.transform='';});
+});
+/* count-up once */
+try{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);var el=en.target,to=parseFloat(el.dataset.count);if(rm)return;var t0=performance.now();(function s(t){var p=Math.min(1,(t-t0)/1200);el.textContent=(to*(1-Math.pow(1-p,3))).toFixed(1);if(p<1)requestAnimationFrame(s);})(t0);});},{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(function(n){io.observe(n);});}catch(e){}
+
+/* beat shape */
+function lubdub(t){return Math.exp(-Math.pow((t-.04)/.06,2))+.65*Math.exp(-Math.pow((t-.30)/.07,2));}
+function ecgShape(u){var g=function(c,w){return Math.exp(-Math.pow((u-c)/w,2));};return .12*g(.15,.03)-.15*g(.28,.008)+g(.30,.011)-.25*g(.325,.011)+.3*g(.55,.05);}
+
+var bpm=72,target=72,beatT=0,hist=[],ew=0;
+function sizeEcg(){var r=ecg.getBoundingClientRect(),pr=Math.min(2,window.devicePixelRatio||1);ecg.width=Math.max(10,r.width*pr);ecg.height=r.height*pr;ew=Math.floor(ecg.width/2);}
+sizeEcg();
+
+if(typeof THREE==='undefined'){stage.classList.add('nogl');}else{
+var renderer;
+try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});}catch(e){stage.classList.add('nogl');renderer=null;}
+if(renderer){
+ var baseY=.35,narrowF=false;var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100),group=new THREE.Group();
+ scene.add(group);
+
+ /* heart point cloud */
+ var f=function(x,y,z){var a=x*x+2.25*y*y+z*z-1;return a*a*a-x*x*z*z*z-.1125*y*y*z*z*z;};
+ var pos=[],col=[],siz=[],tries=0,cs=new THREE.Color(1,.32,.45),cd=new THREE.Color(.5,.03,.14),c=new THREE.Color();
+ while(pos.length<10500*3&&tries<500000){tries++;
+  var x=(Math.random()*2-1)*1.3,y=(Math.random()*2-1)*.7,z=Math.random()*2.5-1.25,v=f(x,y,z);
+  if(v>0)continue;
+  var d=Math.min(1,-v/.22);
+  if(d>.5&&Math.random()<.6)continue;
+  pos.push(x*1.5,(z-.05)*1.5,y*1.5);
+  c.copy(cs).lerp(cd,d);col.push(c.r,c.g,c.b);siz.push(.7+Math.random()*.9);
+ }
+ var g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+ g.setAttribute('aC',new THREE.Float32BufferAttribute(col,3));
+ g.setAttribute('aS',new THREE.Float32BufferAttribute(siz,1));
+ var mat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+  uniforms:{uP:{value:0},uR:{value:20}},
+  vertexShader:'attribute float aS;attribute vec3 aC;uniform float uP;uniform float uR;varying vec3 vC;void main(){vC=aC;vec3 p=position*(1.0+0.07*uP);vec4 mv=modelViewMatrix*vec4(p,1.0);gl_PointSize=aS*uR*(1.0+0.35*uP)/(-mv.z);gl_Position=projectionMatrix*mv;}',
+  fragmentShader:'varying vec3 vC;void main(){float d=length(gl_PointCoord-0.5);if(d>0.5)discard;float a=smoothstep(0.5,0.0,d);gl_FragColor=vec4(vC*(0.6+0.9*a),a*0.85);}'});
+ group.add(new THREE.Points(g,mat));
+
+ /* orbit rings */
+ function ring(r,tilt,color){var p=[];for(var i=0;i<=96;i++){var a=i/96*Math.PI*2;p.push(Math.cos(a)*r,0,Math.sin(a)*r);}
+  var gg=new THREE.BufferGeometry();gg.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
+  var l=new THREE.Line(gg,new THREE.LineBasicMaterial({color:color,transparent:true,opacity:.35}));l.rotation.x=tilt;scene.add(l);return l;}
+ var r1=ring(2.5,1.2,0x38e1ff),r2=ring(3.0,.5,0xff5273);
+ /* starfield */
+ var sp=[];for(var i=0;i<700;i++){var rr=8+Math.random()*14,th=Math.random()*6.283,ph=Math.acos(2*Math.random()-1);sp.push(rr*Math.sin(ph)*Math.cos(th),rr*Math.sin(ph)*Math.sin(th),rr*Math.cos(ph)-6);}
+ var sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));
+ var stars=new THREE.Points(sg,new THREE.PointsMaterial({color:0x9fd3de,size:.05,transparent:true,opacity:.7,depthWrite:false}));scene.add(stars);
+
+ /* pulse rings on click */
+ var waves=[];
+ function wave(){var m=new THREE.Mesh(new THREE.RingGeometry(.97,1,72),new THREE.MeshBasicMaterial({color:0xff5273,transparent:true,opacity:.8,side:THREE.DoubleSide,depthWrite:false}));m.position.y=group.position.y;m.scale.setScalar(1.2);scene.add(m);waves.push(m);}
+
+ function resize(){var w=window.innerWidth,h=window.innerHeight,pr=Math.min(2,window.devicePixelRatio||1);
+  renderer.setPixelRatio(pr);renderer.setSize(w,h,false);cam.aspect=w/h;
+  var narrow=cam.aspect<1;cam.position.set(0,0,narrow?8.2:5.4);cam.updateProjectionMatrix();
+  baseY=narrow?1.1:.35;narrowF=narrow;mat.uniforms.uR.value=h*pr*.012;sizeEcg();}
+ resize();window.addEventListener('resize',resize);
+
+ /* drag + click */
+ var drag=false,lx=0,ly=0,vy=0,sx=0,sy=0,moved=0,spin=rm?.0015:.005;
+ cv.addEventListener('pointerdown',function(e){drag=true;lx=sx=e.clientX;ly=sy=e.clientY;moved=0;cv.setPointerCapture(e.pointerId);});
+ cv.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);group.rotation.y+=dx*.01;group.rotation.x=Math.max(-.7,Math.min(.7,group.rotation.x+dy*.006));vy=dx*.01;});
+ cv.addEventListener('pointerup',function(){drag=false;if(moved<6){target=124;bpm=124;wave();}});
+ cv.addEventListener('pointercancel',function(){drag=false;});
+ window.addEventListener('scroll',function(){vy+=.002;},{passive:true});
+
+ var visible=true,last=performance.now();
+ document.addEventListener('visibilitychange',function(){visible=!document.hidden;});
+ function frame(now){requestAnimationFrame(frame);var dt=Math.min(.05,(now-last)/1000);last=now;if(!visible)return;
+  bpm+=(72-bpm)*Math.min(1,dt*.6);beatT+=dt;var per=60/bpm;if(beatT>per)beatT-=per;
+  var p=lubdub(beatT/per*.83);mat.uniforms.uP.value=p;
+  var s2=Math.min(1,window.scrollY/window.innerHeight);group.scale.setScalar(1-.5*s2);group.position.x+=((narrowF?0:2.7*s2)-group.position.x)*.08;group.position.y=baseY+(narrowF?s2*2.2:0);cv.style.opacity=1-.5*s2;
+  if(!drag){group.rotation.y+=spin+vy;vy*=.94;group.rotation.x*=.98;}
+  r1.rotation.y+=.004;r2.rotation.y-=.003;r1.position.y=r2.position.y=group.position.y;r1.position.x=r2.position.x=group.position.x;r1.scale.setScalar(group.scale.x);r2.scale.setScalar(group.scale.x);stars.rotation.y+=.0004;
+  for(var i=waves.length-1;i>=0;i--){var w=waves[i];w.scale.multiplyScalar(1.035);w.material.opacity*=.965;if(w.material.opacity<.02){scene.remove(w);w.geometry.dispose();w.material.dispose();waves.splice(i,1);}}
+  /* ecg */
+  hist.push(ecgShape(beatT/per));if(hist.length>ew)hist.shift();
+  var W=ecg.width,H=ecg.height;ectx.clearRect(0,0,W,H);ectx.lineWidth=2.4;ectx.strokeStyle='#38e1ff';ectx.shadowColor='#38e1ff';ectx.shadowBlur=10;ectx.beginPath();
+  for(var j=0;j<hist.length;j++){var X=j*2,Y=H*.78-hist[j]*H*.62;if(j)ectx.lineTo(X,Y);else ectx.moveTo(X,Y);}ectx.stroke();
+  bpmEl.textContent=Math.round(bpm);
+  renderer.render(scene,cam);}
+ requestAnimationFrame(frame);
+}}
+})();
+</script>
+</body>
+</html>
